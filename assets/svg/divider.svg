@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="20" viewBox="0 0 1200 20" role="img" aria-label="section divider">
+  <defs>
+    <pattern id="dots" width="16" height="20" patternUnits="userSpaceOnUse"><rect x="4" y="7" width="7" height="7" rx="1" fill="#fff"/></pattern>
+    <mask id="m"><rect width="1200" height="20" fill="url(#dots)"/></mask>
+    <linearGradient id="glowband" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset="0.5" stop-color="#22d3ee"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g mask="url(#m)">
+    <rect width="1200" height="20" fill="#a855f7" opacity="0.35"/>
+    <rect x="-300" width="300" height="20" fill="url(#glowband)">
+      <animate attributeName="x" values="-300;1200" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
