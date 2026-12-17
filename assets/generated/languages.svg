@@ -7,30 +7,34 @@
   <rect x="1" y="1" width="478" height="208" rx="14" fill="url(#bg)" stroke="url(#acc)" stroke-opacity="0.7" stroke-width="1.5"/>
   <text x="24" y="38" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="url(#acc)">Most Used Languages</text>
   <clipPath id="barclip"><rect x="24" y="56" width="0" height="12" rx="6"><animate attributeName="width" from="0" to="432" dur="1.2s" fill="freeze"/></rect></clipPath>
-  <g clip-path="url(#barclip)"><rect x="24.00" y="56" width="162.07" height="12" fill="#663399"/><rect x="186.07" y="56" width="97.38" height="12" fill="#f7523f"/><rect x="283.45" y="56" width="76.64" height="12" fill="#e34c26"/><rect x="360.09" y="56" width="52.28" height="12" fill="#4F5D95"/><rect x="412.37" y="56" width="42.51" height="12" fill="#f1e05a"/><rect x="454.88" y="56" width="1.12" height="12" fill="#3178c6"/></g>
+  <g clip-path="url(#barclip)"><rect x="24.00" y="56" width="159.49" height="12" fill="#663399"/><rect x="183.49" y="56" width="95.83" height="12" fill="#f7523f"/><rect x="279.32" y="56" width="75.42" height="12" fill="#e34c26"/><rect x="354.73" y="56" width="51.45" height="12" fill="#4F5D95"/><rect x="406.18" y="56" width="41.84" height="12" fill="#f1e05a"/><rect x="448.01" y="56" width="6.88" height="12" fill="#3572A5"/><rect x="454.90" y="56" width="1.10" height="12" fill="#3178c6"/></g>
   <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.0s" dur="0.5s" fill="freeze"/>
     <circle cx="30" cy="91" r="6" fill="#663399"/>
     <text x="44" y="96" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#e6edf3">CSS</text>
-    <text x="224" y="96" text-anchor="end" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#9aa4bf">37.5%</text></g>
+    <text x="224" y="96" text-anchor="end" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#9aa4bf">36.9%</text></g>
   <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.1s" dur="0.5s" fill="freeze"/>
     <circle cx="250" cy="91" r="6" fill="#f7523f"/>
     <text x="264" y="96" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#e6edf3">Blade</text>
-    <text x="444" y="96" text-anchor="end" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#9aa4bf">22.5%</text></g>
+    <text x="444" y="96" text-anchor="end" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#9aa4bf">22.2%</text></g>
   <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.2s" dur="0.5s" fill="freeze"/>
     <circle cx="30" cy="119" r="6" fill="#e34c26"/>
     <text x="44" y="124" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#e6edf3">HTML</text>
-    <text x="224" y="124" text-anchor="end" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#9aa4bf">17.7%</text></g>
+    <text x="224" y="124" text-anchor="end" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#9aa4bf">17.5%</text></g>
   <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.3s" dur="0.5s" fill="freeze"/>
     <circle cx="250" cy="119" r="6" fill="#4F5D95"/>
     <text x="264" y="124" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#e6edf3">PHP</text>
-    <text x="444" y="124" text-anchor="end" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#9aa4bf">12.1%</text></g>
+    <text x="444" y="124" text-anchor="end" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#9aa4bf">11.9%</text></g>
   <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.4s" dur="0.5s" fill="freeze"/>
     <circle cx="30" cy="147" r="6" fill="#f1e05a"/>
     <text x="44" y="152" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#e6edf3">JavaScript</text>
-    <text x="224" y="152" text-anchor="end" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#9aa4bf">9.8%</text></g>
+    <text x="224" y="152" text-anchor="end" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#9aa4bf">9.7%</text></g>
   <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.5s" dur="0.5s" fill="freeze"/>
-    <circle cx="250" cy="147" r="6" fill="#3178c6"/>
-    <text x="264" y="152" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#e6edf3">TypeScript</text>
-    <text x="444" y="152" text-anchor="end" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#9aa4bf">0.3%</text></g>
+    <circle cx="250" cy="147" r="6" fill="#3572A5"/>
+    <text x="264" y="152" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#e6edf3">Python</text>
+    <text x="444" y="152" text-anchor="end" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#9aa4bf">1.6%</text></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="0.5s" fill="freeze"/>
+    <circle cx="30" cy="175" r="6" fill="#3178c6"/>
+    <text x="44" y="180" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#e6edf3">TypeScript</text>
+    <text x="224" y="180" text-anchor="end" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" fill="#9aa4bf">0.3%</text></g>
 
 </svg>
